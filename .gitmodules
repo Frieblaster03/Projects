@@ -1,0 +1,3 @@
+[submodule "cf_ai_oncall_assistant"]
+	path = cf_ai_oncall_assistant
+	url = https://github.com/Frieblaster03/cf_ai_oncall_assistant.git
